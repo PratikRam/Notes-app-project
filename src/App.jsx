@@ -13,10 +13,11 @@ const App = () => {
       return;
     }
 
-    const copyTask = [...task];
-    copyTask.push({ Title, Detail });
-    setTask(copyTask);
+    // const copyTask = [...task];
+    // copyTask.push({ Title, Detail });
+    // setTask(copyTask);
 
+    setTask([...task, { Title, Detail }]);
     console.log(task);
 
     setTitle("");
